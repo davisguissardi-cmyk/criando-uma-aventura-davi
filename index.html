@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200..1000&display=swap" rel="stylesheet">
+    <title>Invasão no Omnitrix</title>
+</head>
+<body>
+<main>
+
+<!-- INÍCIO -->
+<div class="passo ativo" id="passo-0">
+     <img src="ominitix.png" alt="começo">
+    <p>
+        O Omnitrix ativou sozinho em Bellwood. Alarmes alienígenas disparam e portais dimensionais começam a se abrir. 
+        Você encontrou o relógio e precisa decidir rápido o que fazer.
+    </p>
+
+    <button class="btn-proximo" data-proximo="1">Tentar fugir da área</button>
+    <button class="btn-proximo" data-proximo="2">Ativar o Omnitrix e enfrentar a ameaça</button>
+</div>
+
+<!-- FUGA -->
+<div class="passo" id="passo-1">
+    <p>
+        Você tenta escapar, mas portais alienígenas surgem ao seu redor. 
+        A situação está ficando fora de controle.
+    </p>
+
+    <button class="btn-proximo" data-proximo="3">Seguir pela rota rápida</button>
+    <button class="btn-proximo" data-proximo="4">Buscar informações primeiro</button>
+</div>
+
+<!-- LUTA -->
+<div class="passo" id="passo-2">
+    <p>
+        Você ativa o Omnitrix. A transformação começa enquanto alienígenas invadem a área.
+    </p>
+
+    <button class="btn-proximo" data-proximo="5">Usar força bruta</button>
+    <button class="btn-proximo" data-proximo="6">Ir direto ao núcleo do Omnitrix</button>
+</div>
+
+<!-- ROTA RÁPIDA -->
+<div class="passo" id="passo-3">
+    <p>
+        Você avança rapidamente pelos becos. Descobre que alguém está manipulando o Omnitrix de fora.
+    </p>
+
+    <button class="btn-proximo" data-proximo="7">Ir para a base secreta</button>
+    <button class="btn-proximo" data-proximo="8">Procurar o portal principal</button>
+</div>
+
+<!-- BUSCAR INFORMAÇÕES -->
+<div class="passo" id="passo-4">
+    <p>
+        Você analisa os sinais energéticos. Encontra uma mensagem oculta sobre a invasão.
+    </p>
+
+    <button class="btn-proximo" data-proximo="9">Analisar a mensagem</button>
+    <button class="btn-proximo" data-proximo="7">Ir para a base secreta</button>
+</div>
+
+<!-- FORÇA BRUTA -->
+<div class="passo" id="passo-5">
+    <p>
+        Usando o poder do Omnitrix, você derrota vários invasores. Porém o relógio começa a ficar instável.
+    </p>
+
+    <button class="btn-proximo" data-proximo="8">Forçar caminho até o núcleo</button>
+    <button class="btn-proximo" data-proximo="9">Procurar o causador da invasão</button>
+</div>
+
+<!-- NÚCLEO -->
+<div class="passo" id="passo-6">
+    <p>
+        Você chega perto do núcleo do Omnitrix. Uma figura misteriosa bloqueia seu caminho.
+    </p>
+
+    <button class="btn-proximo" data-proximo="10">Lutar contra a figura</button>
+    <button class="btn-proximo" data-proximo="7">Recuar e buscar reforços</button>
+</div>
+
+<!-- BASE SECRETA -->
+<div class="passo" id="passo-7">
+    <p>
+        Na base secreta você descobre a verdade: alguém está usando o Omnitrix como portal para invadir a Terra.
+        O tempo está se esgotando.
+    </p>
+
+    <button class="btn-proximo" data-proximo="8">Ir estabilizar o núcleo</button>
+    <button class="btn-proximo" data-proximo="9">Expor o responsável</button>
+</div>
+
+<!-- FINAL BOM -->
+<div class="passo" id="passo-8">
+    <img src="davi.png" alt="Vitória">
+    <p>
+        Você consegue estabilizar o Omnitrix e fechar todos os portais. 
+        A invasão é completamente interrompida.
+        <strong>FIM ÉPICO</strong>
+    </p>
+</div>
+
+<!-- FINAL NEUTRO -->
+<div class="passo" id="passo-9">
+    <img src="boa.png" alt="Neutro">
+    <p>
+        Você consegue conter a invasão, mas o Omnitrix fica danificado. 
+        A ameaça foi parada... por enquanto.
+        <strong>FIM NEUTRO</strong>
+    </p>
+</div>
+
+<!-- FINAL RUIM -->
+<div class="passo" id="passo-10">
+    <img src="derrota.png" alt="Derrota">
+    <p>
+        A figura misteriosa era poderosa demais. O Omnitrix sobrecarrega e você perde o controle.
+        A invasão continua.
+        <strong>FIM RUIM</strong>
+    </p>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
